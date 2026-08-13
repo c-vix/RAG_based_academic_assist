@@ -1,0 +1,66 @@
+.doc-upload-wrapper {
+  margin-bottom: 24px;
+}
+
+.doc-upload-zone {
+  border: 2px dashed var(--border-upload);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  background: var(--bg-upload);
+  outline: none;
+}
+
+.doc-upload-zone:hover,
+.doc-upload-zone:focus-visible {
+  border-color: var(--border-upload-active);
+  background: var(--bg-upload-hover);
+}
+
+.doc-upload-zone.drag-active {
+  border-color: var(--accent);
+  background: var(--bg-upload-hover);
+  border-style: solid;
+}
+
+.doc-upload-zone.uploading {
+  cursor: default;
+  opacity: 0.75;
+}
+
+.doc-upload-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--accent-muted);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uploading .doc-upload-icon {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+.doc-upload-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.doc-upload-hint {
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+}

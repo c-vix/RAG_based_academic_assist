@@ -1,0 +1,74 @@
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Name field with suggestion dropdown ── */
+.inst-name-wrap {
+  position: relative;
+}
+
+.inst-suggestions {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  list-style: none;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.inst-suggestions-label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  padding: 8px 12px 6px;
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.inst-suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  text-align: left;
+  transition: background var(--transition-fast);
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.inst-suggestion-item:hover {
+  background: var(--bg-surface-hover);
+}
+
+.inst-suggestion-icon {
+  color: var(--accent);
+  display: flex;
+  flex-shrink: 0;
+}
+
+.inst-suggestion-name {
+  flex: 1;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.inst-suggestion-type {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  text-transform: capitalize;
+  flex-shrink: 0;
+}

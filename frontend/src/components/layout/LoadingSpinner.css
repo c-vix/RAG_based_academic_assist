@@ -1,0 +1,23 @@
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px 24px;
+}
+
+.spinner-icon {
+  color: var(--accent);
+  animation: spin 1s linear infinite;
+}
+
+.spinner-message {
+  font-size: 0.875rem;
+  color: var(--text-tertiary);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
